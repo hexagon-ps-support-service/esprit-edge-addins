@@ -11,10 +11,18 @@ Newest package per ESPRIT EDGE release; all versions under [Releases](https://gi
 
 | ESPRIT EDGE | Version | Package |
 | --- | --- | --- |
-| 2026.3 | 1.0.20 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.20/Hexagon.Esprit.Edge.2026.3.Addins.1.0.20.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.20/Hexagon.Esprit.Edge.2026.3.Addins.1.0.20.EN.msi) |
-| 2026.2 | 1.0.20 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.20/Hexagon.Esprit.Edge.2026.2.Addins.1.0.20.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.20/Hexagon.Esprit.Edge.2026.2.Addins.1.0.20.EN.msi) |
+| 2026.3 | 1.0.22 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.3.Addins.1.0.22.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.3.Addins.1.0.22.EN.msi) |
+| 2026.2 | 1.0.22 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.2.Addins.1.0.22.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.2.Addins.1.0.22.EN.msi) |
 
 <!-- releases -->
+
+---
+
+## Version 1.0.22 – 2026-12-09
+
+ESPRIT EDGE 2026.3, 2026.2
+
+- Neues Add-in Werkzeugimport: Werkzeuge mit Haltern aus dem Edgecam-Toolstore in ESPRIT EDGE übernehmen
 
 ---
 
