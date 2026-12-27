@@ -11,10 +11,19 @@ Newest package per ESPRIT EDGE release; all versions under [Releases](https://gi
 
 | ESPRIT EDGE | Version | Package |
 | --- | --- | --- |
-| 2026.3 | 1.0.22 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.3.Addins.1.0.22.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.3.Addins.1.0.22.EN.msi) |
-| 2026.2 | 1.0.22 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.2.Addins.1.0.22.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.22/Hexagon.Esprit.Edge.2026.2.Addins.1.0.22.EN.msi) |
+| 2026.4 | 1.0.35 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.4.Addins.1.0.35.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.4.Addins.1.0.35.EN.msi) |
+| 2026.3 | 1.0.35 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.3.Addins.1.0.35.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.3.Addins.1.0.35.EN.msi) |
+| 2026.2 | 1.0.35 | [DE](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.2.Addins.1.0.35.DE.msi) / [EN](https://github.com/hexagon-ps-support-service/esprit-edge-addins/releases/download/v1.0.35/Hexagon.Esprit.Edge.2026.2.Addins.1.0.35.EN.msi) |
 
 <!-- releases -->
+
+---
+
+## Version 1.0.35 – 2026-12-27
+
+ESPRIT EDGE 2026.4, 2026.3, 2026.2
+
+- Add-ins now also for ESPRIT EDGE 2026.4
 
 ---
 
